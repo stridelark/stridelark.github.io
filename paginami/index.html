@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="pl" data-title-pl="Paginami — złóż papier w porządny PDF"
+      data-title-en="Paginami — fold paper into a proper PDF">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paginami</title>
+<meta name="description" content="Paginami is an Android scanner that folds any photo of a page into a small, sharp, searchable PDF — and shows which words it is not sure about. Everything stays on your phone. In development.">
+<meta name="theme-color" content="#f7f4ee">
+<meta property="og:title" content="Paginami — fold paper into a proper PDF">
+<meta property="og:description" content="An Android scanner that turns a photo of a page into a small, sharp, searchable PDF. No account, no ads, no watermark.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://stridelark.com/paginami/">
+<meta property="og:image" content="https://stridelark.com/paginami/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="ikona.svg" type="image/svg+xml">
+<link rel="stylesheet" href="paginami.css">
+<script src="paginami.js"></script>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="./" aria-label="Paginami">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#17202e"/><path d="M19 12h19l12 12v26a2 2 0 0 1-2 2H19a2 2 0 0 1-2-2V14a2 2 0 0 1 2-2z" fill="#f7f4ee"/><path d="M38 12l12 12H40a2 2 0 0 1-2-2z" fill="#e2472f"/><path d="M23 32h18M23 39h18M23 46h11" stroke="#17202e" stroke-width="2.6" stroke-linecap="round"/></svg>
+    Paginami
+  </a>
+  <nav>
+    <a href="#jak"><span lang="pl">Jak działa</span><span lang="en">How it works</span></a>
+    <a href="#dowody"><span lang="pl">Co wyróżnia</span><span lang="en">What's different</span></a>
+    <a href="#testy"><span lang="pl">Testy</span><span lang="en">Testing</span></a>
+    <span class="lang" role="group" aria-label="Język / Language"><button data-set="pl">PL</button><button data-set="en">EN</button></span>
+  </nav>
+</div></header>
+
+<main>
+  <div class="wrap hero">
+    <div>
+      <span class="eyebrow" lang="pl">Skaner na Androida · w przygotowaniu</span>
+      <span class="eyebrow" lang="en">Android scanner · in development</span>
+      <h1 lang="pl">Złóż papier w&nbsp;<em>porządny PDF</em>.</h1>
+      <h1 lang="en">Fold paper into a&nbsp;<em>proper PDF</em>.</h1>
+      <p class="lead" lang="pl">Origami zamienia kartkę w coś pięknego. Paginami zamienia krzywe zdjęcie kartki
+        w mały, ostry plik, w którym da się szukać — i mówi uczciwie, których słów nie jest pewne.</p>
+      <p class="lead" lang="en">Origami turns a sheet into something beautiful. Paginami turns a crooked photo
+        of a page into a small, sharp, searchable file — and honestly tells you which words it is not sure about.</p>
+      <div class="cta">
+        <a class="btn" href="#testy"><span lang="pl">Zapisz się na testy</span><span lang="en">Join the test group</span></a>
+        <a class="btn ghost" href="#jak"><span lang="pl">Zobacz, jak działa</span><span lang="en">See how it works</span></a>
+      </div>
+      <p class="note" lang="pl">Bez konta. Bez reklam. Bez znaku wodnego. Wszystko zostaje na telefonie.</p>
+      <p class="note" lang="en">No account. No ads. No watermark. Everything stays on your phone.</p>
+    </div>
+
+    <div class="fold-demo" aria-label="Przed i po / Before and after">
+      <div class="pane before" aria-hidden="true"><div class="page"><i></i></div>
+        <span class="label"><span lang="pl">Zdjęcie</span><span lang="en">Photo</span></span></div>
+      <div class="pane after" aria-hidden="true"><div class="page"><u></u><b></b></div>
+        <span class="label">PDF</span></div>
+      <div class="seam" aria-hidden="true"></div>
+      <input type="range" min="8" max="92" value="52" aria-label="Przesuń, żeby porównać zdjęcie i PDF / Slide to compare photo and PDF">
+    </div>
+  </div>
+
+  <section id="jak"><div class="wrap">
+    <h2 lang="pl">Trzy zagięcia</h2>
+    <h2 lang="en">Three folds</h2>
+    <p class="sub" lang="pl">Tyle dzieli kartkę na biurku od pliku, którego nie wstyd wysłać.</p>
+    <p class="sub" lang="en">That is all that separates a sheet on your desk from a file you are happy to send.</p>
+    <ol class="steps">
+      <li>
+        <h3 lang="pl">Zrób zdjęcie</h3><h3 lang="en">Take a photo</h3>
+        <p lang="pl">Kartka, rozkładówka książki, stary druk. Pod kątem, w kiepskim świetle — nie szkodzi.</p>
+        <p lang="en">A sheet, a book spread, an old print. At an angle, in poor light — that is fine.</p>
+      </li>
+      <li>
+        <h3 lang="pl">Paginami składa</h3><h3 lang="en">Paginami folds</h3>
+        <p lang="pl">Kadruje do kartki, prostuje perspektywę i zagięcia, wyrównuje światło i pożółkłe tło,
+          czyta tekst.</p>
+        <p lang="en">It crops to the sheet, straightens perspective and curves, evens out light and yellowed
+          background, and reads the text.</p>
+      </li>
+      <li>
+        <h3 lang="pl">Masz porządny PDF</h3><h3 lang="en">You have a proper PDF</h3>
+        <p lang="pl">Mały, ostry, z tekstem do wyszukiwania i kopiowania. Gotowy do wysłania, druku
+          albo archiwum.</p>
+        <p lang="en">Small, sharp, with text you can search and copy. Ready to send, print or archive.</p>
+      </li>
+    </ol>
+  </div></section>
+
+  <section id="dowody"><div class="wrap">
+    <h2 lang="pl">Czego nie robi zwykły skaner</h2>
+    <h2 lang="en">What an ordinary scanner doesn't do</h2>
+    <p class="sub" lang="pl">Aplikacja jest w budowie. To, co poniżej, to kierunek, w którym idziemy;
+      liczby pochodzą z testów silnika, na którym powstaje.</p>
+    <p class="sub" lang="en">The app is under construction. This is where we are heading; the numbers come
+      from tests of the engine it is built on.</p>
+
+    <div class="proofs">
+      <article class="proof wide">
+        <div>
+          <h3 lang="pl">Mówi, czego nie jest pewne</h3>
+          <h3 lang="en">It tells you what it is unsure about</h3>
+          <p lang="pl">Każdy skaner czasem przekręci słowo. Paginami nie udaje, że tak nie jest: niepewne
+            słowa trafiają na listę do sprawdzenia, z wycinkiem obrazu obok. Niczego nie „poprawia”
+            po cichu.</p>
+          <p lang="en">Every scanner misreads a word now and then. Paginami does not pretend otherwise:
+            uncertain words go to a review list, next to a crop of the image. Nothing is “corrected”
+            behind your back.</p>
+        </div>
+        <div>
+          <p class="sample" lang="pl">Litwo! Ojczyzno moja! ty jesteś jak <mark>zdrowie</mark>; ile cię trzeba
+            cenić, ten tylko się <mark>dowie</mark>, kto cię stracił.</p>
+          <p class="sample" lang="en">It was the best of times, it was the <mark>worst</mark> of times, it was
+            the age of <mark>wisdom</mark>, it was the age of foolishness.</p>
+          <ul class="review" lang="pl" aria-label="Przykładowa lista słów do sprawdzenia">
+            <li><code>zdrowie</code> <span>do sprawdzenia</span> <span class="pct">62%</span></li>
+            <li><code>dowie</code> <span>do sprawdzenia</span> <span class="pct">58%</span></li>
+          </ul>
+          <ul class="review" lang="en" aria-label="Sample review list">
+            <li><code>worst</code> <span>to review</span> <span class="pct">62%</span></li>
+            <li><code>wisdom</code> <span>to review</span> <span class="pct">58%</span></li>
+          </ul>
+          <p class="fine" lang="pl">Przykład poglądowy.</p>
+          <p class="fine" lang="en">Illustrative example.</p>
+        </div>
+      </article>
+
+      <article class="proof">
+        <h3 lang="pl">Małe pliki, ostre litery</h3>
+        <h3 lang="en">Small files, sharp letters</h3>
+        <p lang="pl">Tusz i papier zapisujemy osobno, więc litery zostają ostre, a plik chudnie.</p>
+        <p lang="en">Ink and paper are stored separately, so letters stay sharp while the file shrinks.</p>
+        <div class="size"><s>1,7&nbsp;MB</s><strong>46&nbsp;KB</strong><span lang="pl">jedna strona</span><span lang="en">one page</span></div>
+        <p class="fine" lang="pl">Strona atlasu z 1891 r. z biblioteki cyfrowej, w testach silnika.</p>
+        <p class="fine" lang="en">A page of an 1891 atlas from a digital library, in engine tests.</p>
+      </article>
+
+      <article class="proof">
+        <h3 lang="pl">Książki i stare druki</h3>
+        <h3 lang="en">Books and old prints</h3>
+        <p lang="pl">Dzielenie rozkładówek, prostowanie zagięć przy grzbiecie, usuwanie pożółkłego tła
+          i przebić druku. Do tego kontrola, czy nie zgubiłeś strony.</p>
+        <p lang="en">Splitting spreads, flattening the curve near the spine, removing yellowed background
+          and show-through. Plus a check that no page went missing.</p>
+        <ul class="chips">
+          <li lang="pl">rozkładówki</li><li lang="en">spreads</li>
+          <li lang="pl">zagięcia</li><li lang="en">page curl</li>
+          <li lang="pl">numery stron</li><li lang="en">page numbers</li>
+          <li>PDF/A</li>
+        </ul>
+      </article>
+
+      <article class="proof">
+        <h3 lang="pl">Nie tylko PDF</h3>
+        <h3 lang="en">More than PDF</h3>
+        <p lang="pl">Ten sam skan jako dokument do edycji albo e-book, bez wysyłania pliku na czyjś serwer.</p>
+        <p lang="en">The same scan as an editable document or an e-book, without sending the file to
+          anyone's server.</p>
+        <ul class="chips"><li>PDF</li><li>DOCX</li><li>ODT</li><li>EPUB</li><li>Markdown</li><li>TXT</li></ul>
+      </article>
+
+      <article class="proof">
+        <h3 lang="pl">Obraz jest źródłem prawdy</h3>
+        <h3 lang="en">The image is the source of truth</h3>
+        <p lang="pl">Prostujemy geometrię i światło. Niczego nie domalowujemy i nie generujemy: każdy piksel
+          wyniku pochodzi z Twojego zdjęcia.</p>
+        <p lang="en">We straighten geometry and light. We do not paint in or generate anything: every pixel
+          of the result comes from your photo.</p>
+      </article>
+    </div>
+  </div></section>
+
+  <section id="zasady"><div class="wrap">
+    <h2 lang="pl">Cztery obietnice</h2>
+    <h2 lang="en">Four promises</h2>
+    <p class="sub" lang="pl">Bo skaner ma skanować, a nie łowić abonamenty.</p>
+    <p class="sub" lang="en">Because a scanner should scan, not fish for subscriptions.</p>
+    <div class="pledge">
+      <div><b lang="pl">Zostaje na telefonie</b><b lang="en">Stays on your phone</b>
+        <span lang="pl">Skany i tekst nie są nigdzie wysyłane.</span>
+        <span lang="en">Scans and text are not sent anywhere.</span></div>
+      <div><b lang="pl">Bez konta</b><b lang="en">No account</b>
+        <span lang="pl">Otwierasz i skanujesz.</span>
+        <span lang="en">Open it and scan.</span></div>
+      <div><b lang="pl">Bez reklam</b><b lang="en">No ads</b>
+        <span lang="pl">Ani jednej, także w wersji darmowej.</span>
+        <span lang="en">Not one, in the free version too.</span></div>
+      <div><b lang="pl">Bez znaku wodnego</b><b lang="en">No watermark</b>
+        <span lang="pl">Twój dokument jest Twój.</span>
+        <span lang="en">Your document is yours.</span></div>
+    </div>
+  </div></section>
+
+  <section id="testy"><div class="wrap">
+    <div class="join">
+      <h2 lang="pl">Skanujesz książki, dokumenty albo archiwalia?</h2>
+      <h2 lang="en">Do you scan books, documents or archives?</h2>
+      <p lang="pl">Szukamy osób, które chcą wypróbować wczesną wersję i powiedzieć nam, co nie działa.
+        Napisz jedno zdanie o tym, co skanujesz. Twojego adresu użyjemy tylko do wysłania zaproszenia.</p>
+      <p lang="en">We are looking for people who want to try an early version and tell us what does not work.
+        Write one sentence about what you scan. We will use your address only to send the invitation.</p>
+      <a class="btn" lang="pl" href="mailto:paginami@stridelark.com?subject=Paginami%20%E2%80%93%20testy">Napisz: paginami@stridelark.com</a>
+      <a class="btn" lang="en" href="mailto:paginami@stridelark.com?subject=Paginami%20%E2%80%93%20testing">Write to paginami@stridelark.com</a>
+    </div>
+  </div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>© 2026 Paginami</span>
+  <a href="privacy.html"><span lang="pl">Prywatność</span><span lang="en">Privacy</span></a>
+  <a href="terms.html"><span lang="pl">Warunki</span><span lang="en">Terms</span></a>
+  <a href="mailto:paginami@stridelark.com">paginami@stridelark.com</a>
+  <span class="by"><span lang="pl">Aplikacja studia</span><span lang="en">An app by</span>
+    <a href="../">Stridelark</a></span>
+</div></footer>
+</body>
+</html>

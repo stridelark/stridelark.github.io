@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Paginami">
+  <rect width="64" height="64" rx="14" fill="#17202e"/>
+  <path d="M19 12h19l12 12v26a2 2 0 0 1-2 2H19a2 2 0 0 1-2-2V14a2 2 0 0 1 2-2z" fill="#f7f4ee"/>
+  <path d="M38 12l12 12H40a2 2 0 0 1-2-2z" fill="#e2472f"/>
+  <path d="M23 32h18M23 39h18M23 46h11" fill="none" stroke="#17202e" stroke-width="2.6" stroke-linecap="round"/>
+</svg>
